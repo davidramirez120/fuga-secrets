@@ -5,5 +5,6 @@ on:
 jobs:
   leer:
     runs-on: ubuntu-latest
+    environment: produccion
     steps:
-      - run: echo "Workflow base, sin fuga"
+      - run: echo "Desplegando desde main"
